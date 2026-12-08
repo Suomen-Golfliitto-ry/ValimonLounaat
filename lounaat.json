@@ -1,20 +1,23 @@
 {
-  "paivitetty": "2026-12-07T10:04:56.566108",
+  "paivitetty": "2026-12-08T10:05:02.103077",
   "ravintolat": [
     {
       "nimi": "Lasihelmi",
       "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/helsinki/lasihelmi/",
       "auki": "10:30–13:00",
       "hinta": "13,00 €",
-      "paiva": "7.12.2026",
+      "paiva": "8.12.2026",
       "ruoat": [
-        "Broilerin filee pihvejä tomaattikastikkeessa - Murg Makhani",
-        "Basmatiriisiä",
-        "Pyttipannua ja paistettu kananmuna",
-        "Lasihelmen Tattilasagnea",
-        "Täyteläistä punajuurisosekeittoa",
-        "Paahdettuja juureksia L,M,G,Veg",
-        "Mustaherukka-puolukkakaurarahkaa ja talon kinuskia"
+        "Lasihelmen jauhelihapihvejä tuore herkkusienikastikkeella",
+        "Perunamuusia",
+        "Paistettua sipulia L,M,G,Veg",
+        "Paneroitua kampelafileetä",
+        "Tilli-sitruunakermaviilikastiketta L,G,A",
+        "Perunamuusia",
+        "Lasihelmen kukkakaali-manchegopihvejä",
+        "Salsa verde",
+        "Paahdettuja yrttiperunoita",
+        "Talon sitruunakakkua"
       ],
       "virhe": null
     },
@@ -23,13 +26,13 @@
       "url": "https://ravintolapalvelut.iss.fi/fero/",
       "auki": "10:30–13:30",
       "hinta": "13,40 €",
-      "paiva": "7.12.2026",
+      "paiva": "8.12.2026",
       "ruoat": [
-        "Lounas: Kookos-tofukormaa ja riisiä",
-        "Lounas: Paistettua lohta, sitruunaista kermaviiliä ja uunijuureksia",
-        "Lounas: Juustogratinoitua uunimakkaraa ja perunamuusia",
-        "Keitto: Bataattisosekeittoa",
-        "Jälkiruoka: Vadelmarahkaa",
+        "Lounas: No Chicken wok sweet&sour-kastikkeessa ja basmatiriisiä",
+        "Lounas: Feron naudanliha-mozzarellalasagnea yrttiöljyllä",
+        "Lounas: Kampelaa hollandaisekastikeessa ja yrttiperunoita",
+        "Keitto: Pinaattikeittoa ja kananmunaa",
+        "Jälkiruoka: Mango-mansikkasmoothie",
         "Salaatti: Ei saatavana tällä hetkellä",
         "Burgeri: Ei saatavana tällä hetkellä",
         "A La Carte: Ei saatavana tällä hetkellä"
@@ -41,19 +44,18 @@
       "url": "https://ravintolapalvelut.iss.fi/ravintola-fucina/",
       "auki": "10:30–13:30",
       "hinta": "13,90 €",
-      "paiva": "7.12.2026",
+      "paiva": "8.12.2026",
       "ruoat": [
-        "Keitto: Tortellini-kasviskeitto (L, vs, soija, chili, kananmuna)",
-        "Lounas: Kebab-Italian style (M,G, vs, chili)",
-        "Lounas: Paistettuja gnoccheja limonello lohella (L, chili, kananmuna, vs) (gluteeniton saatavana erikseen)",
-        "Lounas: Parmesaaniperunoita (VL,G)",
-        "Lounas: Riisiä (V, G)",
-        "Lounas: Paahdettuja kasviksia (V,G)",
+        "Keitto: Kermainen palsternakkakeitto (L,G)",
+        "Lounas: Turskaa Bouillabaisse (L,G, vs, nilviäiset, äyriäiset)",
+        "Lounas: Fucinan jättilihapullat pippurikastikkeella (L,G, chili, vs, soija, kananmuna)",
+        "Lounas: Sahramiriisiä (V,G)",
+        "Lounas: Peruna-kasvispaistosta (V,G)",
         "Lounas: Kasvisvaihtoehto",
-        "Lounas: Fucinan kasvispihvejä talon pestolla (L,G, vs, soija, siemenet, kananmuna) & valkosipulijugurtilla (L,G, vs)",
+        "Lounas: Ravioleita, kurpitsapestoa, pecorinoa & taateleita (VL, kananmuna, siemenet, vs)",
         "Lounas: Pizza",
-        "Lounas: Pizza Margherita & Pizza Salami (gluteeniton saatavana erikseen)",
-        "Jälkiruoka: Espresso-suklaamousse (L,G)"
+        "Lounas: Pizza Margherita & Pizza Kebab (gluteeniton saatavana erikseen)",
+        "Jälkiruoka: Talon omenatiramisua (L, gluteeniton saatavilla erikseen)"
       ],
       "virhe": null
     },
@@ -62,13 +64,14 @@
       "url": "https://ravintolafactory.com/lounasravintolat/ravintolat/helsinki-pitajanmaki/",
       "auki": "10:00–14:00",
       "hinta": "13,20 €",
-      "paiva": "7.12.2026",
+      "paiva": "8.12.2026",
       "ruoat": [
-        "Thaimaalainen rapu-kookoskeitto",
-        "Paistettua lohta sitruuna-hollandaisekastikkeella (VL+G) perunamuusi",
-        "Friteerattua gluteenitonta kanaa – Chicken 65 Intialaisittain (M+G+VS) basmatiriisi",
-        "Paahdettuja herkkusieniä, kasviksia ja Oumph! -suikaleita balsamicokastikkeella sekä herneenversoilla",
-        "Kakkulajitelma"
+        "Mustajuurisosekeitto",
+        "Factoryn lihapullat tummassa karpalo-punaviinikastikkeessa (M+G) maustetut uunilohkoperunat",
+        "Mureaa Kievin kanaa yrttivoi-täytteellä (VL+VS) kurkumariisi (VE+G) chili-majoneesidippi",
+        "Itse tehdyt pinaattiohukaiset (L) puolukkahillo",
+        "Kaurakermalla höystetty herkkusieni-tofupata tomaatti-korianterikastikkeessa",
+        "Factoryn jäätelöbaari"
       ],
       "virhe": null
     },
@@ -77,13 +80,13 @@
       "url": "https://www.sodexo.fi/ravintolat/ravintola-valaja",
       "auki": "10:30–13:00",
       "hinta": "14,00 €",
-      "paiva": "7.12.2026",
+      "paiva": "8.12.2026",
       "ruoat": [
-        "Lounasbuffet: Pannupaistettua wienerleikettä & wienerleikkeen lisukkeet\nKotoisaa jauhelihakastiketta kermalla\nPalak Paneer -juustocurrya & ananas chutney\nTuhtia perunamuusia\nJasmineriisiä \nHerkkusienikeittoa\nPäivän paistetut kasvikset",
-        "Bowl Mood: Punainen Thai Curry, jasminriisillä & tuoreilla yrteillä",
-        "Bowl Mood: Punainen Thai Curry tofulla, jasminriisillä & tuoreilla yrteillä",
+        "Lounasbuffet: Paneroitua kampelaleikettä & Remouladekastiketta\nMakkarastroganoff smetanalla ja suolakurkuilla\nKäsin taputellut kasvispihvit\nRemouladea\nJogurttikastiketta\nPerunamuusia\nBasmatiriisiä\nPunajuurikeittoa\nPäivän paistetut kasvikset",
+        "Bowl Mood: Porsasta Teriyaki-chilikastikkeella & kasviksilla, jasminriisiä & tuoreita yrttejä",
+        "Bowl Mood: Tofua Teriyaki-chilikastikkeella & kasviksilla, jasminriisiä & tuoreita yrttejä",
         "Delisalaatti: Delisalaatti vaihtuvilla kasviksilla, hedelmillä ja joka päivä vähintään kaksi erillaista proteiinia",
-        "Jälkiruoka: Jäätelöitä, mansikkahilloa, laadukasta & vastuullista kahvia ja teetä."
+        "Jälkiruoka: Andriin appelsiini-kakkua hunajalla, vastuullista kahvia & teetä"
       ],
       "virhe": null
     },
@@ -92,7 +95,7 @@
       "url": "https://www.ravintolatali.fi/lounas",
       "auki": "11:00–14:00",
       "hinta": "15,00 €",
-      "paiva": "7.12.2026",
+      "paiva": "8.12.2026",
       "ruoat": [
         "(Ruokalista julkaistaan kuvana – katso ravintolan sivu)"
       ],
