@@ -1,19 +1,21 @@
 {
-  "paivitetty": "2026-12-22T10:03:50.526167",
+  "paivitetty": "2026-12-23T10:04:09.505551",
   "ravintolat": [
     {
       "nimi": "Lasihelmi",
       "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/helsinki/lasihelmi/",
       "auki": "10:30–13:00",
       "hinta": "13,00 €",
-      "paiva": "22.12.2026",
+      "paiva": "23.12.2026",
       "ruoat": [
-        "Lasihelmen jauhelihalasagnea ja valkosipulimurskaa",
-        "Tandoorikanaa jogurttikastikkeessa",
-        "Basmatiriisiä",
-        "Talon kasvispihvejä L,M,A Yrtti-kermaviilikastiketta L,G,A",
-        "Juuressosekeittoa L,G,A",
-        "Lasihelmen pannukakkua L,A Hilloa ja kermavaahtoa L,G,A"
+        "Rapeaa kanaa korealaisittain - Chicken Gochujang",
+        "Gochujang-majoneesia",
+        "Paistettuja kasvisnuudeleita",
+        "Puna-ahventa ja piparjuurihollandaisea",
+        "Tillimuhennettua perunaa",
+        "Pappardelle tuorepastaa, pestoa ja herkkusieniä A,ILML,VS",
+        "Kukkakaalisosekeittoa L,G,A",
+        "Jouluisia kahvipöydän herkkuja L,A"
       ],
       "virhe": null
     },
@@ -22,7 +24,7 @@
       "url": "https://ravintolapalvelut.iss.fi/fero/",
       "auki": "10:30–13:30",
       "hinta": "13,40 €",
-      "paiva": "22.12.2026",
+      "paiva": "23.12.2026",
       "ruoat": [],
       "virhe": "Ravintola suljettu"
     },
@@ -31,18 +33,19 @@
       "url": "https://ravintolapalvelut.iss.fi/ravintola-fucina/",
       "auki": "10:30–13:30",
       "hinta": "13,90 €",
-      "paiva": "22.12.2026",
+      "paiva": "23.12.2026",
       "ruoat": [
-        "Keitto: Sienikeittoa L,G",
-        "Lounas: Fucinan jauhelihapihvejä L,G, kananmuna",
-        "Lounas: Tonnikalalasagnea L (G saatavilla erikseen)",
-        "Lounas: Yrttikermaperunat L,G, vs",
-        "Lounas: Rummo pastaa V (G saatavilla erikseen)",
+        "Keitto: Pinaattikeitto L,G",
+        "Lounas: Marry Me kana (L,G, vs, kananmuna)",
+        "Lounas: Lihapulla-sienipasta (L, kananmuna, chili, vs)",
+        "Lounas: Maalaisranskalaisia (V,G)",
+        "Lounas: Wokki vihannekset (V,G)",
+        "Lounas: Yrttikermaperunaa (L,G, vs)",
         "Lounas: Kasvisvaihtoehto",
-        "Lounas: Juuresmoussaka L,G, vs, chili",
+        "Lounas: Fucinan kasvispihvejä (L,G, kananmuna, vs, siemenet)",
         "Lounas: Pizza",
-        "Lounas: Pizza Margherita & Pizza Pepperoni (G saatavilla erikseen)",
-        "Jälkiruoka: Marjarahkaa L,G"
+        "Lounas: Pizza Margherita & Pizza Buffet (G saatavilla erikseen)",
+        "Jälkiruoka: Jälkkäribuffa"
       ],
       "virhe": null
     },
@@ -51,7 +54,7 @@
       "url": "https://ravintolafactory.com/lounasravintolat/ravintolat/helsinki-pitajanmaki/",
       "auki": "10:00–14:00",
       "hinta": "13,20 €",
-      "paiva": "22.12.2026",
+      "paiva": "23.12.2026",
       "ruoat": [],
       "virhe": "Päivän listaa ei löydy"
     },
@@ -60,12 +63,9 @@
       "url": "https://www.sodexo.fi/ravintolat/ravintola-valaja",
       "auki": "10:30–13:00",
       "hinta": "14,00 €",
-      "paiva": "22.12.2026",
+      "paiva": "23.12.2026",
       "ruoat": [
-        "Lounasbuffet: Kananpoikaa ja yrttejä ranskalaisittain kermaisella kastikkeella\nKasvismuhennoksella täytettyjä kesäkurpitsoja, munakoisoja & paprikoita tuoretomaattikastikkeella\nMehevää uuniturskaa mausteisessa tomaattikastikkeessa\nPurjo-perunasosekeittoa\nPaahdettua yrt",
-        "Bowl Mood: Valajan Poke bowl paistetulla lohella wasabimajoneesilla",
-        "Bowl Mood: Valajan Poke bowl kylmäsavustetusta tofusta & herkkusienistä wasabimajoneesilla",
-        "Jälkiruoka: Kaura-omena paistos, sekä vastuullista kahvia & teetä"
+        "Bowl Mood: Olemme siirtyneet joululomalle. Hyvää joulua & uutta vuotta. Nähdään jälleen tammikuun ensimmäisenä maanantaina, 4.1.2027"
       ],
       "virhe": null
     },
@@ -74,7 +74,7 @@
       "url": "https://www.ravintolatali.fi/lounas",
       "auki": "11:00–14:00",
       "hinta": "15,00 €",
-      "paiva": "22.12.2026",
+      "paiva": "23.12.2026",
       "ruoat": [
         "(Ruokalista julkaistaan kuvana – katso ravintolan sivu)"
       ],
