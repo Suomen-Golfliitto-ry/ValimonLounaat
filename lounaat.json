@@ -1,12 +1,12 @@
 {
-  "paivitetty": "2026-12-28T10:06:06.489700",
+  "paivitetty": "2026-12-29T10:04:32.460509",
   "ravintolat": [
     {
       "nimi": "Lasihelmi",
       "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/helsinki/lasihelmi/",
       "auki": "10:30–13:00",
       "hinta": "13,00 €",
-      "paiva": "28.12.2026",
+      "paiva": "29.12.2026",
       "ruoat": [],
       "virhe": "Päivän listaa ei löydy"
     },
@@ -15,13 +15,13 @@
       "url": "https://ravintolapalvelut.iss.fi/fero/",
       "auki": "10:30–13:30",
       "hinta": "13,40 €",
-      "paiva": "28.12.2026",
+      "paiva": "29.12.2026",
       "ruoat": [
-        "Lounas: Satay-tofua, naanleipää ja riisiä",
-        "Lounas: Fish&Chips ja tartar-kastiketta",
-        "Lounas: Naudanlihawokkia ja riisiä",
-        "Keitto: Aura-juuressosekeittoa",
-        "Jälkiruoka: Suklaamoussea",
+        "Lounas: Rapeaksi paistettua tofua ja paholaisenhilloa",
+        "Lounas: Perinteistä jauhelihakastiketta ja perunamuusia",
+        "Lounas: Butter-chikceniä ja basmatiriisiä",
+        "Keitto: Paahdettua tomaattikeittoa",
+        "Jälkiruoka: Puolukkapiirakkaa ja vaniljavaahtoa (saatavana gluteeniton jälkiruoka)",
         "Salaatti: Ei saatavana",
         "Burgeri: Ei saatavana",
         "A La Carte: Ei saatavana"
@@ -33,7 +33,7 @@
       "url": "https://ravintolapalvelut.iss.fi/ravintola-fucina/",
       "auki": "10:30–13:30",
       "hinta": "13,90 €",
-      "paiva": "28.12.2026",
+      "paiva": "29.12.2026",
       "ruoat": [],
       "virhe": "Päivän listaa ei löydy"
     },
@@ -42,14 +42,14 @@
       "url": "https://ravintolafactory.com/lounasravintolat/ravintolat/helsinki-pitajanmaki/",
       "auki": "10:00–14:00",
       "hinta": "13,20 €",
-      "paiva": "28.12.2026",
+      "paiva": "29.12.2026",
       "ruoat": [
-        "Pinaattikeitto (L+G) keitetty kananmuna",
-        "Paistettua lohta kermaisessa äyriäiskastikkeessa (L+G+VS) grillatut perunat",
-        "Pariloidut porsaan ulkofilepihvit teriyakikastikkeella (M+G+VS) basmatiriisi",
-        "Buffalo-chilikastikkeella maustettu kana Mac & Cheese cheddarjuustolla",
-        "Täyteläinen suppilovahverorisotto tofulla",
-        "Macchiato-minituulihatut"
+        "Kermainen juureskeitto",
+        "Factoryn lihapullat rosepippurikastikkeessa (L+G+VS) perunamuusi",
+        "Yrteillä ja valkosipulilla höystettyä kanaa tomaatti-korianterisalsalla (M+G+VS) basmatiriisi",
+        "Itse tehdyt pinaattiohukaiset (L) puolukkahillo",
+        "Grillattua parsakaalia ja kukkakaalia rapealla Härkiksellä ja babypinaatilla",
+        "Factoryn jäätelöbaari"
       ],
       "virhe": null
     },
@@ -58,7 +58,7 @@
       "url": "https://www.sodexo.fi/ravintolat/ravintola-valaja",
       "auki": "10:30–13:00",
       "hinta": "14,00 €",
-      "paiva": "28.12.2026",
+      "paiva": "29.12.2026",
       "ruoat": [],
       "virhe": "Päivän listaa ei löydy"
     },
@@ -67,7 +67,7 @@
       "url": "https://www.ravintolatali.fi/lounas",
       "auki": "11:00–14:00",
       "hinta": "15,00 €",
-      "paiva": "28.12.2026",
+      "paiva": "29.12.2026",
       "ruoat": [
         "(Ruokalista julkaistaan kuvana – katso ravintolan sivu)"
       ],
