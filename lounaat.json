@@ -1,12 +1,12 @@
 {
-  "paivitetty": "2026-12-31T10:04:06.743916",
+  "paivitetty": "2027-01-01T10:04:11.515233",
   "ravintolat": [
     {
       "nimi": "Lasihelmi",
       "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/helsinki/lasihelmi/",
       "auki": "10:30–13:00",
       "hinta": "13,00 €",
-      "paiva": "31.12.2026",
+      "paiva": "1.1.2027",
       "ruoat": [],
       "virhe": "Päivän listaa ei löydy"
     },
@@ -15,25 +15,16 @@
       "url": "https://ravintolapalvelut.iss.fi/fero/",
       "auki": "10:30–13:30",
       "hinta": "13,40 €",
-      "paiva": "31.12.2026",
-      "ruoat": [
-        "Lounas: Savutofu \"Carbonaraa\"",
-        "Lounas: Hodari-buffa (saatavana kasvisnakki)",
-        "Lounas: Nachoja, tacomaustettua broileri-kasvishöystöä, cheddarkastiketta ja salsaa",
-        "Keitto: Kermaista kasvissosekeittoa",
-        "Jälkiruoka: Jäätelöbuffet herkkulisukkeilla",
-        "Salaatti: Ei saatavana",
-        "Burgeri: Ei saatavana",
-        "A La Carte: Ei saatavana"
-      ],
-      "virhe": null
+      "paiva": "1.1.2027",
+      "ruoat": [],
+      "virhe": "Ravintola suljettu"
     },
     {
       "nimi": "Ravintola Fucina",
       "url": "https://ravintolapalvelut.iss.fi/ravintola-fucina/",
       "auki": "10:30–13:30",
       "hinta": "13,90 €",
-      "paiva": "31.12.2026",
+      "paiva": "1.1.2027",
       "ruoat": [],
       "virhe": "Päivän listaa ei löydy"
     },
@@ -42,22 +33,16 @@
       "url": "https://ravintolafactory.com/lounasravintolat/ravintolat/helsinki-pitajanmaki/",
       "auki": "10:00–14:00",
       "hinta": "13,20 €",
-      "paiva": "31.12.2026",
-      "ruoat": [
-        "Perinteinen hernekeitto savupotkalla (M+G) pilkottua sipulia",
-        "Nepalilaista Tikka Masala -kanaa (L+G+VS) basmatiriisi",
-        "Factoryn pannupihvit kermaisessa mummon ruskeassa kastikkeessa (L+G+VS) perunamuusi",
-        "Grillattuja kauden kasviksia tofulla ja chipotle-chiliöljyllä",
-        "Factoryn letut (L) oman keittiön mansikkahillo (VE+G) vaniljavaahto (L+G) jäätelö"
-      ],
-      "virhe": null
+      "paiva": "1.1.2027",
+      "ruoat": [],
+      "virhe": "Ravintola suljettu"
     },
     {
       "nimi": "Ravintola Valaja",
       "url": "https://www.sodexo.fi/ravintolat/ravintola-valaja",
       "auki": "10:30–13:00",
       "hinta": "14,00 €",
-      "paiva": "31.12.2026",
+      "paiva": "1.1.2027",
       "ruoat": [],
       "virhe": "Päivän listaa ei löydy"
     },
@@ -66,7 +51,7 @@
       "url": "https://www.ravintolatali.fi/lounas",
       "auki": "11:00–14:00",
       "hinta": "15,00 €",
-      "paiva": "31.12.2026",
+      "paiva": "1.1.2027",
       "ruoat": [
         "(Ruokalista julkaistaan kuvana – katso ravintolan sivu)"
       ],
